@@ -10,7 +10,6 @@ cask "cleanshot@4" do
   homepage "https://cleanshot.com/"
 
   conflicts_with cask: "cleanshot"
-  depends_on macos: ">= :catalina"
 
   app "CleanShot X.app"
 
